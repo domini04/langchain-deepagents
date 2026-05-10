@@ -1,0 +1,26 @@
+[project]
+name = "deepagents-learning"
+version = "0.1.0"
+description = "Learning Deep Agents (LangChain harness) — notebook-based curriculum"
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "deepagents==0.5.6",
+    "langchain>=1.0",
+    "langgraph>=1.0",
+    "langchain-anthropic>=0.3",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+    "python-dotenv>=1.0",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+capstone = [
+    "tavily-python>=0.5",
+]
+trace = [
+    "langsmith>=0.2",
+]
+
+[tool.uv]
+package = false
